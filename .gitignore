@@ -1,0 +1,4 @@
+# Original photo includes GPS metadata and is not needed at runtime.
+profile.jpg
+.vercel
+.DS_Store
