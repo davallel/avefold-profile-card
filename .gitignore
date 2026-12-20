@@ -2,3 +2,4 @@
 profile.jpg
 .vercel
 .DS_Store
+.env*
